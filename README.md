@@ -3,7 +3,7 @@
 音璃（原名「QQ音乐本地歌词」）是一个面向 QQ 音乐 20.7.5.8 / 21.0.7.8 的 LSPosed 模块，基于 libxposed API 102。它为 QQ 音乐加上液态玻璃导航与迷你播放器、独立的竖屏播放页和逐字歌词，同时提供多音源补词、封面增强、界面精简、SuperLyric 歌词同步等功能。
 
 - 源码与详细说明：[WhiteMoon319/Yinli](https://github.com/WhiteMoon319/Yinli)
-- 版本：2.1.1（versionCode 29），适用于 Android 13 及以上
+- 版本：2.1.2（versionCode 30），适用于 Android 13 及以上
 - 作用域：`com.tencent.qqmusic`
 
 ## 主要功能
