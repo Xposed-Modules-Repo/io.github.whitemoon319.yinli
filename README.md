@@ -3,8 +3,14 @@
 音璃（原名「QQ音乐本地歌词」）是一个面向 QQ 音乐 20.7.5.8 / 21.0.7.8 的 LSPosed 模块，基于 libxposed API 102。它为 QQ 音乐加上液态玻璃导航与迷你播放器、宿主内横竖屏播放页和逐字歌词，同时提供多音源补词、封面增强、界面精简、SuperLyric 歌词同步等功能。
 
 - 源码与详细说明：[WhiteMoon319/Yinli](https://github.com/WhiteMoon319/Yinli)
-- 音璃 2.3（versionCode 33）适用于 Android 13 及以上
+- 音璃 2.4（versionCode 34）适用于 Android 13 及以上
 - 作用域：`com.tencent.qqmusic`
+
+## 2.4 更新
+
+可选的「音璃首页（实验）」支持快捷入口、歌单与歌曲分区，默认关闭。歌词舞台支持跟随封面取色、手选背景及独立翻译和音译开关。改进无标签栏与歌单详情页的悬浮迷你播放器，修复黑胶装饰误作封面及收藏红心跳变的问题。
+
+从 2.3 升级后，如需网页舞台，请在 QQ 音乐播放页和音璃预览中按需更新资源包。已导入 `Yinli-Folia-8fc58e18434d6fbd.zip` 时无需重复下载。
 
 ## 主要功能
 
@@ -14,7 +20,7 @@
 - 支持附近队列选歌、单曲限次、暂停定位和桌面歌词开关。可用操作取决于 QQ 当前播放模式和媒体会话。播放菜单可切回 QQ 原生界面。
 - 歌词支持翻译、音译、全词浏览和点句跳转。可从文件导入 LRC、YRC、KRC，长按一句可生成歌词卡片。
 - 除经典、聚光、雨窗和海报外，还可预览 19 种 Folia 样式。横屏舞台就绪后自动全屏，浮动控制条支持切歌、暂停与队列。拖动左端点阵移位，点击可折叠。按返回键恢复分栏。
-- 网页样式需在「⋯ → Folia 资源包」按需下载约 6.33 MiB 的资源，也可从[主仓发布页](https://github.com/WhiteMoon319/Yinli/releases/tag/v2.3)下载原始 ZIP 并使用本机导入。QQ 音乐和音璃预览分别保存。静止样式无需下载。缺包时保留原生歌词。
+- 网页样式需在「⋯ → Folia 资源包」按需下载约 6.41 MiB 的资源，也可从[主仓发布页](https://github.com/WhiteMoon319/Yinli/releases/tag/v2.4)下载原始 ZIP 并使用本机导入。QQ 音乐和音璃预览分别保存。静止样式无需下载。缺包时保留原生歌词。
 - 自动匹配：手动绑定优先，其次同名 lrc、内嵌歌词、QQ 原生歌词，缺词时联网补全（网易云 / 酷狗 / 酷我 / LRCLIB）。
 - 封面增强：本地内嵌封面与网易云封面注入，首页 minibar 小封面 Bitmap 缓存处理。
 - 界面精简：可隐藏会员推广、直播、商城、推荐词、红点、气泡；开启后账号区由音璃重建，保留头像、昵称、角标与主页入口，去除会员背景与装饰。
@@ -23,10 +29,10 @@
 - 运行时视图发现：21.0.7.8 起播放页控件、顶栏、分类标签、我的净化与队列玻璃按视图树结构/层级/文本/几何关系查找，不依赖混淆资源 ID。
 - 性能与诊断：可手动检查更新、导出完整日志（版本、设备、dex 发现结果、功能开关、事件与运行日志）。
 
-可在「音源与缓存」备份设置、手动歌词和自定义封面。恢复时合并数据，覆盖同名项。
+可在「备份与恢复」备份设置、手动歌词和自定义封面。恢复时合并数据，覆盖同名项。
 
 ## 安装包
 
 在本仓库的 [Releases](https://github.com/Xposed-Modules-Repo/io.github.whitemoon319.yinli/releases/latest) 下载 APK。安装后在 LSPosed 中启用音璃，只勾选 QQ 音乐并重新启动 QQ 音乐。
 
-音璃原有代码适用 GPLv3，Folia 舞台和移植部分适用 AGPLv3。可从[主仓下载对应源码和许可](https://github.com/WhiteMoon319/Yinli/releases/download/v2.3/Yinli-2.3-source.zip)。详细信息见[构建与授权说明](https://github.com/WhiteMoon319/Yinli/blob/main/folia/README.md)。
+音璃原有代码适用 GPLv3，Folia 舞台和移植部分适用 AGPLv3。可从[主仓下载对应源码和许可](https://github.com/WhiteMoon319/Yinli/releases/download/v2.4/Yinli-2.4-source.zip)。详细信息见[构建与授权说明](https://github.com/WhiteMoon319/Yinli/blob/main/folia/README.md)。
